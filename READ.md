@@ -38,6 +38,10 @@ This project analyzes historical sales data and predicts future sales using Mach
 
 The best model is selected based on Mean Absolute Error (MAE).
 
+## 📸 Project Screenshot
+
+![Sales Forecasting Dashboard](sales-dashboard.png)
+
 📂 Project Structure
 
 Sales_Forecasting_Project/
